@@ -1,0 +1,1 @@
+- The potential for changelly to go down before the coins exit out the other side are of concern. One way to resolve this could be to make the user provide a NAV address to eject the coins to.
